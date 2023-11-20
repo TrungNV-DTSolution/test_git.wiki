@@ -1,4 +1,3 @@
-![Screenshot (27)](https://github.com/TrungRegit/test_git/assets/151488029/d9c73411-c26a-4776-90c1-76ca2dd605d6)
 ![Screenshot (31)](https://github.com/TrungRegit/test_git/assets/151488029/72a18156-e79f-4be0-8d12-ed30e4fe2436)
 ![Screenshot (32)](https://github.com/TrungRegit/test_git/assets/151488029/b1870a5a-9ca5-464d-9b84-53159a5b1f37)
 ![Screenshot (33)](https://github.com/TrungRegit/test_git/assets/151488029/198d2a61-4863-4b40-a467-b49e98b51c77)
